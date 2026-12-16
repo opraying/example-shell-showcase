@@ -1,0 +1,31 @@
+// Holt declarative project manifest (`example-shell-showcase`, standalone example)
+{
+  "name": "example-shell-showcase",
+  "id": "dev.verx.example.shell-showcase",
+  "title": "Verx: Shell Showcase",
+  "version": "0.1.0",
+  "entry": "main.tsx",
+  "output": "example-shell-showcase-main",
+  "routes": "app",
+  "platforms": [
+    "macos",
+    "ios"
+  ],
+  "window": [
+    960,
+    640
+  ],
+  "chrome": {
+    "chromeCaps": [
+      "toolbar",
+      "title",
+      "subtitle",
+      "tabs",
+      "back",
+      "sidebar",
+      "trailing",
+      "glass",
+      "settings"
+    ]
+  }
+}

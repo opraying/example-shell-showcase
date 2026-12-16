@@ -1,0 +1,9 @@
+{
+  "name": "example-shell-showcase",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "solid-js": "^1.9",
+    "verx": "file:../holt/exports/verx"
+  }
+}
